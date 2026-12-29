@@ -8,6 +8,8 @@ First, run the development server:
 npm run dev
 # or
 
+```
+
 ## Screenshots
 
 ![Home](screenshots/home.png)
@@ -16,6 +18,7 @@ npm run dev
 
 Production build (next build) served locally with next start.
 
+```bash
 yarn dev
 # or
 pnpm dev
