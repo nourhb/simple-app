@@ -7,6 +7,15 @@ First, run the development server:
 ```bash
 npm run dev
 # or
+
+## Screenshots
+
+![Home](screenshots/home.png)
+
+![Mobile](screenshots/mobile.png)
+
+Production build (next build) served locally with next start.
+
 yarn dev
 # or
 pnpm dev
